@@ -10,15 +10,15 @@
 #include <Adafruit_SSD1306.h>
 
 // Network details
-const char* ssid = "SKY3CGXS";
-const char* password = "bZcXQJDtV4L3";
+const char* ssid = "########";
+const char* password = "#########";
 
 // Database connection details
 const char* SUPABASE_URL = "https://vjlhycdsvohlsmahkxds.supabase.co/rest/v1/sensor-data";
-const char* SUPABASE_KEY = "sb_publishable_-R076AxbfZOf5HIO9QfP2w_eGB7kGlZ";
+const char* SUPABASE_KEY = "###########";
 
 // Sun position API connection details
-const char* APIVERVE_KEY = "apv_0c4ff5dc-cbb9-49d6-85cb-03cea789fbfb";
+const char* APIVERVE_KEY = "############";
 
 // INA219 current/voltage sensors
 Adafruit_INA219 battery_monitor(0x40);
