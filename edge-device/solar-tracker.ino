@@ -195,39 +195,12 @@ void loop() {
   float panel_current = panel_monitor.getCurrent_mA();
   float panel_power = panel_monitor.getPower_mW();
 
-  Serial.println(panel_power);
-
-  // Display panel voltage/current on OLED display (for testing)
-  String voltage_display = "Voltage (V): ";
-  voltage_display += String(panel_voltage, 2);
-
-  String current_display = "Current (mA): ";
-  current_display += String(panel_current, 2);
-
-  display.clearDisplay();
-
-
-
-
-  display.setCursor(0,0);
-  display.print(voltage_display);
-  display.setCursor(0, 32);
-  display.print(current_display);
-  display.display();
-
-
   // Take battery measurements
   float battery_voltage = battery_monitor.getBusVoltage_V();
   float battery_current = battery_monitor.getCurrent_mA();
   float battery_power = battery_monitor.getPower_mW();
 
-  //y_axis_servo.write(0);
-  //delay(2000);
-  //y_axis_servo.write(90);
-  //delay(2000);
-  //y_axis_servo.write(180);
-
-  //sendData(battery_voltage, battery_current, battery_power, panel_voltage, panel_current, panel_power);
+  sendData(battery_voltage, battery_current, battery_power, panel_voltage, panel_current, panel_power);
 
   delay(50);
 
